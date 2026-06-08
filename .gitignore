@@ -1,0 +1,35 @@
+# Unreal Engine binary files
+*.exe
+*.dll
+*.pdb
+*.pak
+*.ucas
+*.utoc
+
+# Build artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Logs
+*.log
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Unreal Engine
+Engine/
+
+# Game binaries
+FPS_EnemyTest/
